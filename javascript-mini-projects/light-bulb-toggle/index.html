@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="style.css">    
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script src="script.js"></script>
+    <h3 id="main"> Not Subscribe </h3>
+    <button type="button" onclick='document.getElementById("main").innerHTML="Subscribe"'> Subscribe </button>
+
+    <br><br>
+       <h3>Date And Time</h3>
+       <p id="time"></p>
+       <button type="=button" onclick ='document.getElementById("time").innerHTML=Date()'>Display Date</button>     
+   
+    <br><br>
+    <h3>Light On And Off</h3>
+     <button onclick='document.getElementById("light").src="image/pic_bulbon.gif"'>Turn On</button>
+     <img src="image/pic_bulboff.gif" id="light"> 
+     <button onclick='document.getElementById("light").src="image/pic_bulboff.gif"'>Trun Off</button>       
+
+    <br><br>
+    <h3 id="demo">Font Size</h3>
+    <button onclick='document.getElementById("demo").innerHTML=""'>Remove</button>'
+    
+    
+</body>
+</html> 

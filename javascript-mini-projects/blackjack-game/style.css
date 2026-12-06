@@ -1,0 +1,67 @@
+body{
+    background-image:url(image/back.jpg);
+    background-repeat: no-repeat;
+    background-size: 100%;
+
+   }
+  h1 {
+    font-size: 45px;
+    color: #96e996;
+    margin-top: 40px;
+    text-shadow: 0 2px 6px rgba(0,0,0,0.6);
+    text-align: center;
+  }
+
+  h3 {
+    font-size:30px;
+    font-weight: 400;
+    margin: 10px 0;
+    color: aliceblue;
+  }
+
+  #result {
+    font-size: 2.5rem;
+    font-weight: bold;
+    color: #4bda87;
+    margin-top: 5px;
+  }
+
+  #newCard {
+    font-size: 55px;
+    font-weight: bold;
+    font-style: italic;
+    color: #ffffff;
+    border: solid;
+    margin: 30px 0;
+    text-shadow: 0 3px 10px rgba(0,0,0,0.5);
+  }
+
+  #btn-res{
+    display: none;
+    margin: 20px;;
+  }
+
+  /* --- Button Style --- */
+  #btn , #btn-res {
+    background: #47c56d;
+    color: white;
+    border: none;
+    padding: 15px 40px;
+    font-size: 1.2rem;
+    font-weight: bold;
+    border-radius: 10px;
+    cursor: pointer;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+    transition: all 0.3s ease;
+    margin-top: 20px;
+  }
+
+  button:hover {
+    background: #306835;
+    transform: translateY(-2px);
+    box-shadow: 0 6px 14px rgba(0,0,0,0.4);
+  }
+
+img{
+    margin-left: 10px;
+}  
